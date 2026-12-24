@@ -42,7 +42,7 @@ GENERATIONS = 80
 MAX_TREE_HEIGHT = 10
 
 # Seed list for statistical validation
-SEEDS = [42, 123, 456, 789, 1011, 2022, 3033, 4044, 5055, 6066]
+SEEDS = [42, 43, 44, 45, 46, 48, 260, 650, 780, 1780]
 N_SEEDS = len(SEEDS)
 
 if len(sys.argv) > 1:
