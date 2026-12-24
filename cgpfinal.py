@@ -33,7 +33,7 @@ from scipy.stats import wilcoxon, ttest_rel
 # =========================================================
 # CONFIG
 # =========================================================
-DATASET_NAME = ""
+DATASET_NAME = "PWD2021"
 DATASET_PATH = "PWD2021.csv"
 TARGET_COLUMN = "isphish"
 
