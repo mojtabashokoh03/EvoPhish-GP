@@ -31,7 +31,7 @@ The main scripts included in this repository are described below.
 
 ### 1. Fitness Evaluation
 
-- **`cpfinal.py`** — Implements the single-objective fitness function used in the initial experimental implementation.
+- **`cgpfinal.py`** — Implements the single-objective fitness function used in the initial experimental implementation.
 - **`cgpf1_final.py`** — Implements the subsequent single-objective fitness evaluation approach used in the experiments.
 
 ### 2. Comparative Experiments and Ablation Studies
