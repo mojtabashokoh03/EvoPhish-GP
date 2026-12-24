@@ -53,7 +53,7 @@ from scipy.stats import friedmanchisquare, wilcoxon
 # CONFIG
 # =========================================================
 # گزینه‌های موجود: 'PWD2021', 'phiushiil', 'iscx'
-DATASET_NAME = "phiushiil" 
+DATASET_NAME = "PWD2021" 
 
 DATASET_PATH = "PWD2021.csv"
 TARGET_COLUMN = "isphish"
