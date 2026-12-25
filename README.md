@@ -1,10 +1,10 @@
-# EvoPhish-GP: A Correlation-Aware Symbolic Meta-Ensemble Framework for Adaptive Phishing Website Detection
+# EvoPhish-GP: A Correlation-Aware Symbolic Meta-Ensemble Framework for Phishing Website Detection
 
 ## Overview
 
 This repository contains the source code and experimental implementations associated with the research paper:
 
-**"EvoPhish-GP: A Correlation-Aware Symbolic Meta-Ensemble Framework for Adaptive Phishing Website Detection."**
+**"EvoPhish-GP: A Correlation-Aware Symbolic Meta-Ensemble Framework for Phishing Website Detection."**
 
 The proposed framework generates **15 meta-features** for phishing website detection using a correlation-aware symbolic meta-ensemble approach.
 
@@ -53,7 +53,7 @@ Before running the scripts:
 For example, to execute a script, use:
 
 ```bash
-python cpfinal.py
+python cgpfinal.py
 ```
 
 **Note:** `dataset_loader.py` is responsible for loading the datasets. Run the appropriate experimental script separately to perform the corresponding evaluation. The exact execution commands and required arguments may depend on the implementation.
